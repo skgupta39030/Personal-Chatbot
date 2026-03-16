@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-community
+faiss-cpu
+ollama
+python-docx
+pypdf
+sentence-transformers
+cachetools
+fpdf
+docx2txt
